@@ -2,7 +2,7 @@
 (function(){
   var $=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
 
-  ['.stat-grid','.skills-grid','.project-grid','.badge-grid','.timeline','.about-text','.approach-grid','.now-grid'].forEach(function(sel){
+  ['.stat-grid','.skills-grid','.project-grid','.badge-grid','.cert-grid','.timeline','.about-text','.approach-grid','.now-grid'].forEach(function(sel){
     $(sel).forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.setProperty('--i',i);});});
   });
 
