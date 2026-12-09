@@ -27,7 +27,12 @@ var DATA = {
     { img: 'assets/images/badges/fuzzing-is-power.png',          name: 'Fuzzing Is Power',          desc: 'Module: Web Fuzzing' },
     { img: 'assets/images/badges/academician.png',               name: 'Academician',               desc: 'Hack The Box Academy badge' },
     { img: 'assets/images/badges/philomath.png',                 name: 'Philomath',                 desc: 'Hack The Box Academy badge' },
-    { img: 'assets/images/badges/Unwavering_user.png',           name: 'Unwavering User',           desc: 'Hack The Box Academy badge' }
+    { img: 'assets/images/badges/Unwavering_user.png',           name: 'Unwavering User',           desc: 'Hack The Box Academy badge' },
+    { img: 'assets/images/badges/hunt-the-bug.png',              name: 'Hunt The Bug',              desc: 'Hack The Box Academy badge' },
+    { img: 'assets/images/badges/pyhton_initiate.png',           name: 'Python Initiate',           desc: 'Hack The Box Academy badge' },
+    { img: 'assets/images/badges/shell_scribe.png',              name: 'Shell Scribe',              desc: 'Hack The Box Academy badge' },
+    { img: 'assets/images/badges/the-eye-that-sees-all.png',     name: 'The Eye That Sees All',     desc: 'Hack The Box Academy badge' },
+    { img: 'assets/images/badges/htb-rank-apprentice-grade-2.svg', name: 'Rank: Apprentice (Grade 2)', desc: 'Current Hack The Box rank' }
   ],
 
   /* Lab / machine badges. Leave empty [] until the first lab is solved. */
@@ -428,7 +433,7 @@ renderCompetencies();
     });
     items.push({ label:'Toggle light / dark theme', sub:'Action', icon:'fa-circle-half-stroke', action:function(){ themeBtn && themeBtn.click(); } });
     items.push({ label:'Copy email address', sub:'Action', icon:'fa-envelope', action:function(){ var el = document.querySelector('[data-copy]'); el && el.click(); } });
-    items.push({ label:'Download CV (PDF)', sub:'Action', icon:'fa-download', action:function(){ var a = document.createElement('a'); a.href = 'assets/docs/Ali_Hassan.pdf'; a.download = ''; a.click(); } });
+    items.push({ label:'Download CV (PDF)', sub:'Action', icon:'fa-download', action:function(){ var a = document.createElement('a'); a.href = 'assets/docs/CV/Ali_Hassan.pdf'; a.download = ''; a.click(); } });
     items.push({ label:'Open HackerOne profile', sub:'Link', icon:'fa-bug', action:function(){ window.open('https://hackerone.com/alyhasn?type=user', '_blank', 'noopener'); } });
     items.push({ label:'Open GitHub profile', sub:'Link', icon:'fa-github', action:function(){ window.open('https://github.com/alyhasn', '_blank', 'noopener'); } });
 
