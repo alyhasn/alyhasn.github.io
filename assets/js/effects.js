@@ -6,7 +6,7 @@
 
   /* click ripple */
   if(!rm) document.addEventListener('pointerdown',function(e){
-    var t=e.target.closest&&e.target.closest('.btn,.filter-btn,.contact-link,.nav-cta,.icon-btn');
+    var t=e.target.closest&&e.target.closest('.btn,.filter-btn,.contact-link,.nav-cta,.icon-btn,.cert-id');
     if(!t) return;
     var r=t.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,d=document.createElement('span');
     d.className='ripple';
@@ -79,7 +79,7 @@
   /* small precise cursor dot that grows over clickable elements — a subtle,
      professional touch rather than a full custom-cursor replacement */
   var dot=document.createElement('div');dot.className='cursor-dot';document.body.appendChild(dot);
-  var CLICKABLE='a,button,.btn,.filter-btn,.project-card,.badge-card,.skill-chip,.stat-card,input,.contact-link';
+  var CLICKABLE='a,button,.btn,.filter-btn,.project-card,.badge-card,.skill-chip,.stat-card,input,.contact-link,.cert-thumb,.cert-id';
 
   addEventListener('mousemove',function(e){
     tx=e.clientX;ty=e.clientY;
